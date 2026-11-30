@@ -121,7 +121,7 @@
 					 
                 This modification features (expanding):<br/>
                 <ul>
-                    <li>24 heroes with new moveset and respective systems</li>
+                    <li>25 heroes with new moveset and respective systems</li>
                     <li>8 bosses</li>
                     <li>New stage mode</li>
                     <li>21 handcrafted backgrounds</li>
@@ -133,16 +133,59 @@
                 <h3>Update content</h3>
 				
 				<div id="accordion">
+				  <div class="card" id="cardv05">
+					<div class="card-header">
+					  <h5 class="mb-0">
+						<button class="btn btn-link" data-toggle="collapse" data-target="#collapsev05" aria-expanded="false" aria-controls="collapsev05">
+						  v0.5
+						</button>
+					  </h5>
+					</div>
+
+					<div id="collapsev05" class="collapse show" aria-labelledby="collapsev05" data-parent="#accordion">
+					    <div class="card-body">
+							<h6><b>Readme</b></h6>
+							<ul>
+								<li>HongBa: Fixed description</li>
+							</ul>
+							<h6><b>Balance</b></h6>
+							<ul>
+								<li>Caesar: Can no longer run when holding heavy weapon</li>
+								<li>Ryozaki: Now has guard point when performing Rock Slam</li>
+								<li>Louis: Phoenix Palm in Armored mode can now be looped, MP cost reduced from 25% to 20%</li>
+							</ul>
+							<h6><b>Full character</b></h6>
+							<ul>
+								<li>Caesar: Full remake</li>
+								<li>Tiger: Full remake</li>
+								<li>Bat: Full remake</li>
+							</ul>
+							<h6><b>Graphic</b></h6>
+							<ul>
+								<li>Brad: Added animation for Moonwalk - Fever</li>
+								<li>Crimson: Fixed body proportion of Explosion Charge</li>
+								<li>Pronto: Fixed some weapon and basic actions</li>
+								<li>Ryozaki: Improved Rock Slam</li>
+								<li>Caesar, Tiger, Bat: Improved some basic actions</li>
+							</ul>
+							<h6><b>Bugfix</b></h6>
+							<ul>
+								<li>Bat: Swarm mode will no longer clash with self attacks (except Summon Bats)</li>
+								<li>Louis: Armored mode will no longer emit unwanted clank sounds</li>
+							</ul>
+						</div>
+					</div>
+				  </div>
 				  <div class="card" id="cardv04">
 					<div class="card-header">
 					  <h5 class="mb-0">
-						<button class="btn btn-link" data-toggle="collapse" data-target="#collapsev04" aria-expanded="false" aria-controls="collapsev04">
+						<button class="btn btn-link collapsed" data-toggle="collapse" data-target="#collapsev04" aria-expanded="false" aria-controls="collapsev04">
 						  v0.4
 						</button>
 					  </h5>
 					</div>
 
-					<div id="collapsev04" class="collapse show" aria-labelledby="collapsev03" data-parent="#accordion">
+					<div id="collapsev04" class="collapse" aria-labelledby="collapsev04" data-parent="#accordion">
 					    <div class="card-body">
 							<h6><b>Readme</b></h6>
 							<ul>
@@ -1059,18 +1102,6 @@
                 <td>25</td>
                 <td>Can control direction by pressing ↑/↓<br/>Chain: After <u>any move</u> except any Moonwalk</td>
                 </tr>
-                <tr>
-                <td>Throw Fedora</td>
-                <td>D→A(A)</td>
-                <td>-</td>
-                <td>-</td>
-                </tr>
-                <tr>
-                <td>Climax</td>
-                <td>Moonwalk+DJA</td>
-                <td>25</td>
-                <td>Explodes Fedora</td>
-                </tr>
             </tbody>
             </table>
         </div>
@@ -1141,7 +1172,13 @@
             <h3>Caesar</h3>
 			<p><b>Origin:</b> Caesar from unfinished character collection by Gad<br/>
 			<b>Story:</b> Member of "GAD" (Galaxy Adventurers and Defenders), he is an astronaut timetravelling from future to warn about apocalyse.<br/>
-			<b>System:</b><br/> Not available yet</p>
+			<b>System:</b><br/>Polymerization - Cyber Fairy has initially up to 10 stock<br/>
+			Release state: -3 stock/s, cannot recharge or accelerate<br/>
+			Slow state: +0.33 stock/s<br/>
+			Rapid state: +0.66 stock/s<br/><br/>
+			Grab or attack stunned enemy: +1 stock, Accelerate to Rapid state<br/>
+			Vacuum: +1 stock/block<br/>
+			</p>
             <img src="readme\image\csr_f.png"></img>
             <table class="table table-bordered">
             <thead>
@@ -1154,27 +1191,39 @@
             </thead>
             <tbody>
                 <tr>
+                <td>Cartwheel</td>
+                <td>Run+←D</td>
+                <td>-</td>
+                <td>-</td>
+                </tr>
+                <tr>
                 <td>Surge</td>
                 <td>D→A</td>
                 <td>30</td>
                 <td>-</td>
                 </tr>
                 <tr>
+                <td>Vacuum</td>
+                <td>D→J</td>
+                <td>15+20/s</td>
+                <td>Restocks fairy on block<br/>Press D to cancel</td>
+                </tr>
+                <tr>
                 <td>Cyber Whip</td>
                 <td>D↓J</td>
-                <td>30</td>
+                <td>15</td>
                 <td>-</td>
                 </tr>
                 <tr>
                 <td>Cyber Fairy</td>
-                <td>D↑A(A...)</td>
-                <td>15+15...</td>
+                <td>D↑A</td>
                 <td>-</td>
+                <td>Uses all stock, requires 3</td>
                 </tr>
                 <tr>
                 <td>Quake</td>
                 <td>D↑J</td>
-                <td>15</td>
+                <td>30</td>
                 <td>-</td>
                 </tr>
             </tbody>
@@ -1946,21 +1995,39 @@
             </thead>
             <tbody>
                 <tr>
+                <td>Volleyball</td>
+                <td>Stun+AJA</td>
+                <td>-</td>
+                <td>-</td>
+                </tr>
+                <tr>
                 <td>Tiger Blast</td>
-                <td>D→A</td>
-                <td>10</td>
+                <td>D→A(AA)</td>
+                <td>20...</td>
+                <td>-</td>
+                </tr>
+                <tr>
+                <td>Dash Dropkick</td>
+                <td>D→J</td>
+                <td>15</td>
                 <td>-</td>
                 </tr>
                 <tr>
                 <td>Eye Laser</td>
-                <td>D→J</td>
+                <td>D↓A</td>
                 <td>40</td>
                 <td>4</td>
                 </tr>
                 <tr>
-                <td>Drop Kick</td>
-                <td>D↑A</td>
+                <td>Upperkick</td>
+                <td>D↑A<br/>Run+D↑A</td>
                 <td>20</td>
+                <td>-</td>
+                </tr>
+                <tr>
+                <td>&#8627 Dash Dropkick</td>
+                <td>&#8627 D→J</td>
+                <td>15</td>
                 <td>-</td>
                 </tr>
                 <tr>
@@ -1968,6 +2035,12 @@
                 <td>D↑J</td>
                 <td>40</td>
                 <td>4</td>
+                </tr>
+                <tr>
+                <td>Taunt</td>
+                <td>DJA</td>
+                <td>-</td>
+                <td>-</td>
                 </tr>
             </tbody>
             </table>
@@ -2255,10 +2328,16 @@
                 <th>Move name</th>
                 <th>Key</th>
                 <th>MP cost %</th>
-                <th>HP cost %</th>
+                <th>Notes</th>
                 </tr>
             </thead>
             <tbody>
+                <tr>
+                <td>Rising Punch</td>
+                <td>DA</td>
+                <td>15</td>
+                <td>-</td>
+                </tr>
                 <tr>
                 <td>Eye Laser</td>
                 <td>D→A</td>
@@ -2267,79 +2346,85 @@
                 </tr>
                 <tr>
                 <td>&#8627 Super Laser</td>
-                <td>&#8627 D→A</td>
+                <td>&#8627 A</td>
                 <td>25</td>
                 <td>-</td>
                 </tr>
                 <tr>
                 <td>Speed Punch</td>
-                <td>D→J<br/>Grab+D→J</td>
+                <td>D→J<br/>Grab+J</td>
                 <td>15</td>
                 <td>-</td>
                 </tr>
                 <tr>
-                <td>Rising Punch</td>
-                <td>D↑A</td>
-                <td>30</td>
-                <td>4</td>
+                <td>Summon Bats</td>
+                <td>D↑J</td>
+                <td>40</td>
+                <td>-</td>
                 </tr>
                 <tr>
                 <td>Summon Bats</td>
-                <td>D↑J<br/>DA</td>
+                <td>DJ</td>
                 <td>40</td>
-                <td>4</td>
+                <td>-</td>
                 </tr>
 				<tr>
-                <td>Swarm</td>
-                <td>DAA</td>
-                <td>40</td>
-                <td>4</td>
+                <td>&#8627 Swarm</td>
+                <td>&#8627 A</td>
+                <td>-</td>
+                <td>Enters Swarm mode</td>
                 </tr>
             </tbody>
             </table>
             <h4>Swarm mode</h4>
-            <b>System:</b><br/>Fortified +++ - Has armor equal to around 18 hits that shields damage from all sides<br/>
+            <b>System:</b><br/>Fortified +++ - Has armor equal to 40% HP that shields damage from all sides<br/>
 			Unstoppable - Cannot be interrupted or grabbed<br/>
-			When armor is depleted, summon bats 
+			When armor is depleted, summon bats<br/>
             <table class="table table-bordered">
             <thead>
                 <tr>
                 <th>Move name</th>
                 <th>Key</th>
                 <th>MP cost %</th>
-                <th>HP cost %</th>
+                <th>Notes</th>
                 </tr>
             </thead>
             <tbody>
                 <tr>
-                <td>Strikes</td>
-                <td>AAAA</td>
-                <td>-</td>
+                <td>Rising Punch</td>
+                <td>DA</td>
+                <td>15</td>
                 <td>-</td>
                 </tr>
                 <tr>
                 <td>Eye Laser</td>
-                <td>DD</td>
+                <td>D→A</td>
                 <td>25</td>
                 <td>-</td>
                 </tr>
                 <tr>
                 <td>&#8627 Super Laser</td>
-                <td>&#8627 DA</td>
+                <td>&#8627 A</td>
                 <td>25</td>
                 <td>-</td>
                 </tr>
                 <tr>
                 <td>Speed Punch</td>
-                <td>DJ<br/>Run+DJ<br/>Grab+J</td>
-                <td>-</td>
+                <td>D→J<br/>Grab+J</td>
+                <td>15</td>
                 <td>-</td>
                 </tr>
                 <tr>
-                <td>Rising Punch</td>
-                <td>DA</td>
-                <td>30</td>
-                <td>4</td>
+                <td>Summon Bats</td>
+                <td>DJ</td>
+                <td>40</td>
+                <td>-</td>
+                </tr>
+                <tr>
+                <td>&#8627 Throw Bat</td>
+                <td>&#8627 A</td>
+                <td>-</td>
+                <td>Cancels Swarm mode</td>
                 </tr>
             </tbody>
             </table>
@@ -2626,8 +2711,8 @@
                 </tr>
                 <tr>
                 <td>Phoenix Palm</td>
-                <td>DD</td>
-                <td>20</td>
+                <td>DD(A...)</td>
+                <td>20...</td>
                 <td>-</td>
                 </tr>
                 <tr>
