@@ -133,17 +133,43 @@
                 <h3>Update content</h3>
 				
 				<div id="accordion">
-				  <div class="card" id="cardv05">
+				  <div class="card" id="cardv06">
 					<div class="card-header">
 					  <h5 class="mb-0">
-						<button class="btn btn-link" data-toggle="collapse" data-target="#collapsev05" aria-expanded="false" aria-controls="collapsev05">
-						  v0.5
+						<button class="btn btn-link" data-toggle="collapse" data-target="#collapsev06" aria-expanded="false" aria-controls="collapsev06">
+						  v0.6
 						</button>
 					  </h5>
 					</div>
 
-					<div id="collapsev05" class="collapse show" aria-labelledby="collapsev05" data-parent="#accordion">
+					<div id="collapsev06" class="collapse show" aria-labelledby="collapsev06" data-parent="#accordion">
 					    <div class="card-body">
+							<h6><b>Balance</b></h6>
+							<ul>
+								<li>Nino: Changed MP cost, added DJA key for Big Blast</li>
+							</ul>
+							<h6><b>Full character</b></h6>
+							<ul>
+								<li>Stancher: Full remake</li>
+							</ul>
+						</div>
+					</div>
+				  </div>
+				  <div class="card" id="cardv05">
+					<div class="card-header">
+					  <h5 class="mb-0">
+						<button class="btn btn-link collapsed" data-toggle="collapse" data-target="#collapsev05" aria-expanded="false" aria-controls="collapsev05">
+						  v0.5-0.5.1
+						</button>
+					  </h5>
+					</div>
+
+					<div id="collapsev05" class="collapse" aria-labelledby="collapsev05" data-parent="#accordion">
+					    <div class="card-body">
+							<h6><b>Safety correction (v0.5.1)</b></h6>
+							<ul>
+								<li>Point 70599: Due to disharmony when importing to LF2 remastered, this background poses photosensitivity hazard, flicker effect in purple background state is removed</li>
+							</ul>
 							<h6><b>Readme</b></h6>
 							<ul>
 								<li>HongBa: Fixed description</li>
@@ -548,6 +574,7 @@
             Defend D<br/>Jump J<br/>Attack A<br/>Up ↑<br/>Down ↓<br/>Forward →<br/>Backward ←<br/>
 			   Wait +<br/>Repeat (X...)<br/>Added move (X)<br/>
 			   &#8627: this move can only be cast by chaining from the move above it<br/>
+			   Stun: Press key when near stunned enemy<br/>
 			   Run: Press →→ when standing or walking<br/>
 			   Grab: Press direction towards stunned enemy<br/>
 			   Dash: Run+J or Jump landing+→J<br/>
@@ -555,7 +582,11 @@
 				<p>Single number: Cost is fixed for each cast<br/>
 				A+B: Each cast may consume different amount of MP<br/>
 				A...: Cost is fixed for repeated cast<br/>
-				A/second: Continued move which depletes MP in fixed rate
+				A/second: Continued move which depletes MP in fixed rate<br/><br/>
+                <h4>Fortified +++ Notes</h4>
+				<p>Due to engine limitations, you may find using moves difficult.<br/>
+				Please input keys when character is standing on floor, and enter quickly one by one.<br/>
+				This bug will be solved after a major update that changes game engine.</p>
             </p>
         </div>
 		
@@ -1667,7 +1698,7 @@
             <h3>Nino</h3>
 			<p><b>Origin:</b> Nino from Arcane, Ariel and Memento(XFX)<br/>
 			<b>Story:</b> Martial art master and devout fan of Dragon Ball series, he is quick to act against evil forces... and slightly hot-tempered.<br/>
-			<b>System:</b><br/>Not available yet</p>
+			<b>System:</b><br/>None</p>
             <img src="readme\image\nino_f.png"></img>
             <table class="table table-bordered">
             <thead>
@@ -1675,27 +1706,27 @@
                 <th>Move name</th>
                 <th>Key input</th>
                 <th>MP cost %</th>
-                <th>MP cost %</th>
+                <th>Chain</th>
                 </tr>
             </thead>
             <tbody>
                 <tr>
                 <td>Slide Kick</td>
                 <td>Run+A</td>
-                <td>15</td>
                 <td>-</td>
+                <td>D↑A: Flip Kick</td>
                 </tr>
                 <tr>
                 <td>Energy Blast</td>
                 <td>D→A</td>
                 <td>20</td>
-                <td>-</td>
+                <td>Rapid A: Big Blast (Change move)</td>
                 </tr>
                 <tr>
-                <td>&#8627 Big Blast</td>
-                <td>&#8627 A</td>
+                <td>Big Blast</td>
+                <td>D→AA<br/>DJA</td>
                 <td>50</td>
-                <td>10</td>
+                <td>-</td>
                 </tr>
                 <tr>
                 <td>Sky Slide Kick</td>
@@ -1706,14 +1737,14 @@
                 <tr>
                 <td>Strafe</td>
                 <td>D↓A</td>
-                <td>-</td>
-                <td>-</td>
+                <td>15</td>
+                <td>D↑A: Flip Kick</td>
                 </tr>
                 <tr>
                 <td>Flip Kick</td>
                 <td>D↑A</td>
-                <td>5</td>
                 <td>-</td>
+                <td>J: Aerial Strike</td>
                 </tr>
                 <tr>
                 <td>&#8627 Aerial Strike</td>
@@ -1940,39 +1971,39 @@
             <tbody>
                 <tr>
                 <td>Crystal Blast</td>
-                <td>D→A(AA)<br/>Aerial+D→A</td>
-                <td>15...</td>
+                <td>D→A(A...)<br/></td>
+                <td>10+10+20...</td>
                 <td>-</td>
                 </tr>
                 <tr>
-                <td>Crystal Seal</td>
-                <td>D→J</td>
-                <td>30</td>
+                <td>Crystal Blast (Aerial)</td>
+                <td>Aerial+D→A</td>
+                <td>10</td>
                 <td>-</td>
                 </tr>
                 <tr>
-                <td>Cipher Strike - Forward</td>
-                <td>D↓A</td>
+                <td>Crystal Wave</td>
+                <td>Grab+A<br/>D→J</td>
                 <td>20</td>
+                <td>Seals enemies</td>
+                </tr>
+                <tr>
+                <td>Cipher Strike</td>
+                <td>D↓A</td>
+                <td>15</td>
                 <td>-</td>
                 </tr>
                 <tr>
-                <td>Cipher Strike - Backward</td>
+                <td>Warpslash</td>
                 <td>D↑A</td>
                 <td>20</td>
                 <td>-</td>
                 </tr>
                 <tr>
-                <td>Warphole - Forward</td>
-                <td>D↓J</td>
+                <td>Warphole</td>
+                <td>D↓J<br/>D↑J</td>
                 <td>40</td>
-                <td>-</td>
-                </tr>
-                <tr>
-                <td>Warphole - Backward</td>
-                <td>D↑J</td>
-                <td>40</td>
-                <td>-</td>
+                <td>D↓J: Forward<br/>D↑J: Backward</td>
                 </tr>
             </tbody>
             </table>
@@ -2075,7 +2106,7 @@
                 <td>-</td>
                 </tr>
                 <tr>
-                <td>&#8627 Gust of Wind (Far)</td>
+                <td>&#8627 Gust of Wind (Fast)</td>
                 <td>&#8627 →J</td>
                 <td>40</td>
                 <td>-</td>
@@ -2087,7 +2118,7 @@
                 <td>-</td>
                 </tr>
                 <tr>
-                <td>&#8627 Gust of Wind (Far)</td>
+                <td>&#8627 Gust of Wind (Fast)</td>
                 <td>&#8627 →</td>
                 <td>-</td>
                 <td>-</td>
@@ -2114,7 +2145,7 @@
                 <td>&#8627 Downburst</td>
                 <td>&#8627 A</td>
                 <td>15</td>
-                <td>Breaks Fortified</td>
+                <td>Breaks fortified</td>
                 </tr>
                 <tr>
                 <td>&#8627 Launch Tornado</td>
